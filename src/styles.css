@@ -1,0 +1,95 @@
+:root {
+  --bg: #f4f7fb;
+  --text: #1f2933;
+  --card: #ffffff;
+  --accent: #2563eb;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+.app {
+  min-height: 100vh;
+  background: var(--bg);
+  color: var(--text);
+}
+
+.app.dark {
+  --bg: #111827;
+  --text: #f3f4f6;
+  --card: #1f2937;
+  --accent: #60a5fa;
+}
+
+.navbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.75rem 1.5rem;
+  background: var(--accent);
+  color: #fff;
+}
+
+.brand { font-weight: bold; font-size: 1.2rem; }
+
+.nav-links {
+  display: flex;
+  gap: 1rem;
+  list-style: none;
+  margin: 0 auto 0 1rem;
+  padding: 0;
+}
+
+.nav-links a { color: #fff; text-decoration: none; padding: 0.25rem 0.5rem; }
+.nav-links a.active { border-bottom: 2px solid #fff; }
+
+.theme-btn {
+  padding: 0.4rem 0.8rem;
+  border: 1px solid #fff;
+  background: transparent;
+  color: #fff;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.container { max-width: 700px; margin: 0 auto; padding: 1.5rem; }
+
+.controls { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; margin-bottom: 1rem; }
+.unit-label { margin-left: 1rem; }
+
+select, input, textarea {
+  padding: 0.5rem;
+  font-size: 1rem;
+  border-radius: 6px;
+  border: 1px solid #9ca3af;
+}
+
+.card {
+  background: var(--card);
+  padding: 1rem 1.5rem;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+}
+
+.contact-form { display: flex; flex-direction: column; gap: 0.5rem; }
+.contact-form button {
+  align-self: flex-start;
+  padding: 0.5rem 1.2rem;
+  background: var(--accent);
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.error { color: #dc2626; }
+.success { color: #16a34a; }
+
+@media (max-width: 500px) {
+  .nav-links { margin-left: 0; }
+}
